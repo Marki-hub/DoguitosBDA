@@ -1,0 +1,9 @@
+com\mycompany\dogosobregonpersistencia\IHotDogDAO.class
+com\mycompany\dogosobregonpersistencia\IPedidoDetalleDAO.class
+com\mycompany\dogosobregonpersistencia\IPedidoDAO.class
+com\mycompany\dogosobregonpersistencia\IGenericoDAO.class
+com\mycompany\dogosobregonpersistencia\IClienteDAO.class
+com\mycompany\dogosobregonpersistencia\ClienteDAO.class
+com\mycompany\dogosobregonpersistencia\PedidoDetalleDAO.class
+com\mycompany\dogosobregonpersistencia\HotDogDAO.class
+com\mycompany\dogosobregonpersistencia\PedidoDAO.class
